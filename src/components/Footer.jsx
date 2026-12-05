@@ -41,19 +41,25 @@ export default function Footer() {
         </div>
 
         <div>
-          <p className="eyebrow mb-4">Registered Office</p>
-          <p className="text-sm leading-relaxed">
-            No. 62, Vasantham Avenue, Thirumal Nagar,<br />
-            Palayamkottai, Tirunelveli &ndash; 627007,<br />
-            Tamil Nadu, India
-          </p>
-          <a href="mailto:mharbusiness123@gmail.com" className="mt-3 block font-mono text-sm text-gold">
-            mharbusiness123@gmail.com
-          </a>
-          <a href="tel:+919360072348" className="mt-1 block font-mono text-sm text-gold">
-            +91 93600 72348
-          </a>
-        </div>
+  <p className="eyebrow mb-4">Registered Office</p>
+  <p className="text-sm leading-relaxed">
+    No. 62, Vasantham Avenue, Thirumal Nagar,<br />
+    Palayamkottai, Tirunelveli &ndash; 627007,<br />
+    Tamil Nadu, India
+  </p>
+  <a href="mailto:marasoverseas123@gmail.com" className="mt-3 block font-mono text-sm text-gold">
+    marasoverseas123@gmail.com
+  </a>
+  <a href="tel:+919360072348" className="mt-1 block font-mono text-sm text-gold">
+    +91 93600 72348
+  </a>
+  <a href="tel:+917550119607" className="mt-1 block font-mono text-sm text-gold">
+    +91 75501 19607
+  </a>
+  <a href="tel:+918754843835" className="mt-1 block font-mono text-sm text-gold">
+    +91 87548 43835
+  </a>
+</div>
       </div>
 
       <div className="container-px mx-auto flex max-w-7xl flex-col gap-2 border-t border-white/10 py-6 text-xs text-white/40 md:flex-row md:items-center md:justify-between">
