@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 
-const COMPANY_EMAIL = 'mharbusiness123@gmail.com'
+const COMPANY_EMAIL = 'marasoverseas123@gmail.com'
 
 export default function Contact() {
   const [searchParams] = useSearchParams()
@@ -161,6 +161,12 @@ export default function Contact() {
               </a>
               <a href="tel:+919360072348" className="mt-1 block font-mono text-sm text-gold">
                 +91 93600 72348
+              </a>
+              <a href="tel:+917550119607" className="mt-1 block font-mono text-sm text-gold">
+                +91 75501 19607
+              </a>
+              <a href="tel:+918754843835" className="mt-1 block font-mono text-sm text-gold">
+                +91 87548 43835
               </a>
               <p className="mt-4 text-xs text-slate">
                 Attn: Maharaja &middot; GSTIN 33ACHFM9834F1Z2
